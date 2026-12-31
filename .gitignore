@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Secrets - never commit (brief: "no secrets in the repo")
+.env
+.env.*
+!.env.example
+*.pem
+credentials*
+
+# Python / Node
+.venv/
+__pycache__/
+node_modules/
+dist/
+
+# Full synthetic data pack stays local unless the team decides otherwise
+data/pack/

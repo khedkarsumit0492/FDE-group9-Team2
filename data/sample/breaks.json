@@ -1,0 +1,14 @@
+[
+  {"break_id": "BRK-0001", "trade_id": "TRD-1001", "counterparty_id": "CP-001", "settlement_date": "2026-12-31",
+   "description": "Counterparty SSI shows a different custodian account than our standing instruction.", "reported_type": "ssi_mismatch"},
+  {"break_id": "BRK-0002", "trade_id": "TRD-1002", "counterparty_id": "CP-002", "settlement_date": "2026-12-31",
+   "description": "Block trade allocation missing for 2 of 5 sub-accounts.", "reported_type": "allocation"},
+  {"break_id": "BRK-0003", "trade_id": "TRD-1003", "counterparty_id": "CP-001", "settlement_date": "2026-12-30",
+   "description": "Confirmation price 101.25 does not match booked price 101.20.", "reported_type": "price_quantity_mismatch"},
+  {"break_id": "BRK-0004", "trade_id": "TRD-1004", "counterparty_id": "CP-003", "settlement_date": "2026-12-31",
+   "description": "Counterparty has not affirmed the confirmation; still unmatched after cut-off.", "reported_type": "unmatched_confirmation"},
+  {"break_id": "BRK-0005", "trade_id": "TRD-1005", "counterparty_id": "CP-002", "settlement_date": "2027-01-04",
+   "description": "Stock split announced on the ISIN affects entitlement on this pending trade.", "reported_type": "corporate_action"},
+  {"break_id": "BRK-0006", "trade_id": "TRD-1006", "counterparty_id": "CP-003", "settlement_date": "2026-12-30",
+   "description": "Seller holds insufficient securities on settlement date; shortfall of 2,000 shares.", "reported_type": "insufficient_securities"}
+]

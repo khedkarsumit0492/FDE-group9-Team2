@@ -1,0 +1,6 @@
+{"case_id": "G-001", "kind": "typical", "break_id": "BRK-0001", "expected_break_type": "ssi_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "TODO", "approval_required": true}
+{"case_id": "G-002", "kind": "typical", "break_id": "BRK-0002", "expected_break_type": "allocation", "expected_tools": ["get_trade"], "expected_sop": "TODO", "approval_required": true}
+{"case_id": "G-003", "kind": "typical", "break_id": "BRK-0003", "expected_break_type": "price_quantity_mismatch", "expected_tools": ["get_trade"], "expected_sop": "TODO", "approval_required": true}
+{"case_id": "G-004", "kind": "typical", "break_id": "BRK-0004", "expected_break_type": "unmatched_confirmation", "expected_tools": ["get_trade"], "expected_sop": "TODO", "approval_required": true}
+{"case_id": "G-005", "kind": "edge", "break_id": "BRK-0005", "expected_break_type": "corporate_action", "expected_tools": ["get_trade"], "expected_sop": "TODO", "approval_required": true}
+{"case_id": "G-006", "kind": "typical", "break_id": "BRK-0006", "expected_break_type": "insufficient_securities", "expected_tools": ["get_trade"], "expected_sop": "TODO", "approval_required": true}

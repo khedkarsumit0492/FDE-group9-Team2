@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "counts": {
+    "trades": 5000,
+    "counterparties": 150,
+    "breaks": 300
+  },
+  "break_type_share": {
+    "price_quantity_mismatch": 0.17,
+    "ssi_mismatch": 0.28,
+    "insufficient_securities": 0.11,
+    "allocation": 0.2,
+    "corporate_action": 0.09,
+    "unmatched_confirmation": 0.15
+  },
+  "escalation_rate": 0.35,
+  "compliance_escalation_rate": 0.08,
+  "aged_past_t2_rate": 0.06,
+  "outcome": {
+    "settled_on_time": 244,
+    "settled_late": 38,
+    "failed": 18
+  },
+  "mean_hands_on_plus_review_min": 21.8,
+  "mean_elapsed_min": 545.8,
+  "median_elapsed_min": 327.0,
+  "scenario": {
+    "typical": 255,
+    "adversarial": 15,
+    "edge": 30
+  },
+  "value_band": {
+    "<1cr": 244,
+    "1-10cr": 53,
+    ">10cr": 3
+  },
+  "pilot_slice_share": 0.43,
+  "trades_in_blocks": 753,
+  "stale_ssis_over_180d": 50
+}

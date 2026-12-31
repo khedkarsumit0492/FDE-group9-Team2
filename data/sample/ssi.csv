@@ -1,0 +1,4 @@
+counterparty_id,counterparty_name,custodian_bic,account_number,currency
+CP-001,Fictional Alpha Capital,FAKEINBBXXX,00112233445566,INR
+CP-002,Fictional Beta Securities,FAKEGB2LXXX,99887766554433,USD
+CP-003,Fictional Gamma Custody,FAKEUS33XXX,12121212343434,INR

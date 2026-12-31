@@ -1,0 +1,151 @@
+counterparty_id,counterparty_name,counterparty_type,country,currency,custodian_bic,account_number,market,last_verified,data_classification
+CP-001,Harelyar Securities,broker,US,USD,HARCUSZZXXX,69380459013225,US,2026-08-08,confidential
+CP-002,Quintor Securities,broker,IN,INR,QUIYINZZXXX,69040960956662,IN,2026-07-12,confidential
+CP-003,Zanfen Trust Services,custodian,IN,INR,ZANGINZZXXX,24385291136889,IN,2026-11-16,confidential
+CP-004,Torixba Brokerage,broker,IN,INR,TORNINZZXXX,87692001861608,IN,2026-11-24,confidential
+CP-005,Selgalwex Custody,custodian,IN,INR,SELKINZZXXX,21231276005964,IN,2026-03-08,confidential
+CP-006,Ixorul Investors,asset_manager,DE,EUR,IXOGDEZZXXX,47575252285860,DE,2026-01-02,confidential
+CP-007,Torul Custody,custodian,GB,GBP,TORFGBZZXXX,63401313783666,GB,2026-10-24,confidential
+CP-008,Venkal Bank,bank,IN,INR,VENLINZZXXX,47681471077467,IN,2026-06-16,confidential
+CP-009,Galulpel Banking Corp,bank,IN,INR,GALQINZZXXX,47276634790787,IN,2026-07-14,confidential
+CP-010,Yarselnev Investors,asset_manager,IN,INR,YARSINZZXXX,22792532241887,IN,2026-11-20,confidential
+CP-011,Ulfen Investors,asset_manager,GB,GBP,ULFNGBZZXXX,84468153236994,GB,2026-09-18,confidential
+CP-012,Venyar Custody,custodian,IN,INR,VENJINZZXXX,25699566509423,IN,2026-08-10,confidential
+CP-013,Yarix Brokerage,broker,IN,INR,YARDINZZXXX,98003323776534,IN,2026-08-18,confidential
+CP-014,Ellun Custody,custodian,IN,INR,ELLAINZZXXX,55619420098228,IN,2026-08-12,confidential
+CP-015,Jorharba Securities,broker,IN,INR,JORCINZZXXX,78396202740687,IN,2026-12-05,confidential
+CP-016,Elven Banking Corp,bank,DE,EUR,ELVJDEZZXXX,69552326860070,DE,2026-11-13,confidential
+CP-017,Wexjor Banking Corp,bank,HK,HKD,WEXMHKZZXXX,73541969148340,HK,2026-07-12,confidential
+CP-018,Arselros Securities,broker,IN,INR,ARSCINZZXXX,98818668867694,IN,2026-12-24,confidential
+CP-019,Kalcor Brokerage,broker,IN,INR,KALRINZZXXX,85888697293114,IN,2025-07-25,confidential
+CP-020,Harpelnev Bank,bank,IN,INR,HARPINZZXXX,69611372797663,IN,2025-07-30,confidential
+CP-021,Venul Asset Management,asset_manager,IN,INR,VENDINZZXXX,36964872655108,IN,2026-01-10,confidential
+CP-022,Fenixor Securities,broker,IN,INR,FENQINZZXXX,87454821598574,IN,2026-12-06,confidential
+CP-023,Corzan Custody,custodian,IN,INR,CORRINZZXXX,33167305431760,IN,2025-10-27,confidential
+CP-024,Orjornev Banking Corp,bank,IN,INR,ORJGINZZXXX,18233317914182,IN,2026-02-01,confidential
+CP-025,Baselpel Custody,custodian,US,USD,BASCUSZZXXX,36155712353744,US,2025-10-15,confidential
+CP-026,Morda Brokerage,broker,IN,INR,MORBINZZXXX,21538942380389,IN,2025-09-01,confidential
+CP-027,Ixgalven Trust Services,custodian,IN,INR,IXGEINZZXXX,74348488506306,IN,2025-12-12,confidential
+CP-028,Aror Asset Management,asset_manager,IN,INR,AROSINZZXXX,28641297091759,IN,2026-03-15,confidential
+CP-029,Lunjor Asset Management,asset_manager,SG,SGD,LUNYSGZZXXX,96085328814950,SG,2026-08-08,confidential
+CP-030,Venros Investors,asset_manager,HK,HKD,VENEHKZZXXX,26244702185967,HK,2026-11-29,confidential
+CP-031,Ixjor Asset Management,asset_manager,SG,SGD,IXJXSGZZXXX,81130087191270,SG,2026-11-03,confidential
+CP-032,Corul Banking Corp,bank,IN,INR,CORAINZZXXX,99662299137440,IN,2026-12-14,confidential
+CP-033,Roswexnev Brokerage,broker,HK,HKD,ROSYHKZZXXX,30980502617322,HK,2026-05-25,confidential
+CP-034,Nevel Asset Management,asset_manager,US,USD,NEVMUSZZXXX,59774817488579,US,2026-12-15,confidential
+CP-035,Toryarel Asset Management,asset_manager,DE,EUR,TORPDEZZXXX,35241629255226,DE,2026-11-10,confidential
+CP-036,Venyarhar Capital Markets,broker,GB,GBP,VENDGBZZXXX,41303743251493,GB,2025-07-08,confidential
+CP-037,Jorharar Bank,bank,IN,INR,JORCINZZXXX,59419092540504,IN,2026-10-15,confidential
+CP-038,Ardaix Securities,broker,US,USD,ARDBUSZZXXX,93958486287612,US,2026-10-19,confidential
+CP-039,Nevtorquin Asset Management,asset_manager,IN,INR,NEVGINZZXXX,16245976473228,IN,2026-07-31,confidential
+CP-040,Lunnev Securities,broker,GB,GBP,LUNVGBZZXXX,27539993667475,GB,2026-10-02,confidential
+CP-041,Vennevkal Capital Markets,broker,GB,GBP,VENEGBZZXXX,69172588383926,GB,2026-08-06,confidential
+CP-042,Torsel Capital Markets,broker,GB,GBP,TORKGBZZXXX,39580672052588,GB,2026-12-25,confidential
+CP-043,Orvengal Trust Services,custodian,IN,INR,ORVXINZZXXX,49939265079560,IN,2026-11-12,confidential
+CP-044,Corzanhar Trust Services,custodian,US,USD,COREUSZZXXX,16502685392399,US,2026-03-23,confidential
+CP-045,Ornev Custody,custodian,IN,INR,ORNRINZZXXX,44335685060195,IN,2026-09-18,confidential
+CP-046,Zannev Custody,custodian,IN,INR,ZANSINZZXXX,17067216428502,IN,2025-07-11,confidential
+CP-047,Orel Banking Corp,bank,US,USD,OREVUSZZXXX,96223369305588,US,2026-08-04,confidential
+CP-048,Rosorfen Investors,asset_manager,DE,EUR,ROSWDEZZXXX,83365676470969,DE,2026-10-23,confidential
+CP-049,Corwexjor Securities,broker,IN,INR,CORTINZZXXX,29473727798475,IN,2026-01-20,confidential
+CP-050,Wexgal Securities,broker,IN,INR,WEXTINZZXXX,68516635570362,IN,2026-10-02,confidential
+CP-051,Zanselwex Asset Management,asset_manager,IN,INR,ZANNINZZXXX,10830977300486,IN,2026-07-31,confidential
+CP-052,Nevrosyar Brokerage,broker,SG,SGD,NEVHSGZZXXX,40882911787897,SG,2026-07-24,confidential
+CP-053,Kalvenmor Custody,custodian,IN,INR,KALVINZZXXX,13794750165916,IN,2026-11-23,confidential
+CP-054,Elorfen Custody,custodian,SG,SGD,ELOGSGZZXXX,56001052658905,SG,2026-01-16,confidential
+CP-055,Zannevix Asset Management,asset_manager,IN,INR,ZANBINZZXXX,41556627791939,IN,2026-08-09,confidential
+CP-056,Zanar Asset Management,asset_manager,GB,GBP,ZANVGBZZXXX,43570118862731,GB,2026-06-22,confidential
+CP-057,Orwex Trust Services,custodian,IN,INR,ORWVINZZXXX,33050313382080,IN,2026-11-13,confidential
+CP-058,Jorsel Brokerage,broker,HK,HKD,JORNHKZZXXX,20695320386953,HK,2026-09-20,confidential
+CP-059,Dawex Investors,asset_manager,US,USD,DAWDUSZZXXX,58864019317182,US,2026-07-25,confidential
+CP-060,Quinul Trust Services,custodian,US,USD,QUIRUSZZXXX,71010463725667,US,2025-11-29,confidential
+CP-061,Wexelnev Custody,custodian,HK,HKD,WEXJHKZZXXX,85741403025430,HK,2026-07-12,confidential
+CP-062,Kalharcor Trust Services,custodian,DE,EUR,KALQDEZZXXX,95897498438294,DE,2026-10-24,confidential
+CP-063,Kalfenpel Securities,broker,GB,GBP,KALLGBZZXXX,48881823995661,GB,2026-10-20,confidential
+CP-064,Corhar Trust Services,custodian,US,USD,CORYUSZZXXX,79079016361411,US,2026-10-25,confidential
+CP-065,Harmorwex Securities,broker,IN,INR,HARMINZZXXX,87895559518579,IN,2026-07-30,confidential
+CP-066,Lunwexor Capital Markets,broker,US,USD,LUNDUSZZXXX,37104341530399,US,2026-10-27,confidential
+CP-067,Galyar Investors,asset_manager,IN,INR,GALSINZZXXX,49829794932522,IN,2025-09-04,confidential
+CP-068,Harlunfen Investors,asset_manager,HK,HKD,HAREHKZZXXX,16404974396539,HK,2025-10-02,confidential
+CP-069,Ulzan Trust Services,custodian,HK,HKD,ULZUHKZZXXX,76062113207889,HK,2026-06-26,confidential
+CP-070,Ixpel Securities,broker,IN,INR,IXPRINZZXXX,91205264845975,IN,2026-09-14,confidential
+CP-071,Seljor Securities,broker,US,USD,SELTUSZZXXX,68573752275152,US,2026-11-25,confidential
+CP-072,Zanquin Investors,asset_manager,US,USD,ZANKUSZZXXX,92827843723769,US,2026-09-03,confidential
+CP-073,Toryar Securities,broker,HK,HKD,TORWHKZZXXX,47242567769940,HK,2026-11-02,confidential
+CP-074,Roscor Securities,broker,GB,GBP,ROSYGBZZXXX,76136456823458,GB,2025-11-14,confidential
+CP-075,Wexorcor Brokerage,broker,IN,INR,WEXWINZZXXX,69829744060338,IN,2026-02-17,confidential
+CP-076,Ixel Securities,broker,IN,INR,IXEVINZZXXX,71805818962493,IN,2026-01-26,confidential
+CP-077,Ixquinros Trust Services,custodian,IN,INR,IXQBINZZXXX,70803377084412,IN,2026-07-25,confidential
+CP-078,Zanven Trust Services,custodian,GB,GBP,ZANRGBZZXXX,35543365182713,GB,2026-11-11,confidential
+CP-079,Corpellun Capital Markets,broker,HK,HKD,CORDHKZZXXX,32633866618224,HK,2026-07-07,confidential
+CP-080,Venmorzan Custody,custodian,IN,INR,VENJINZZXXX,26313674240545,IN,2026-10-06,confidential
+CP-081,Nevbagal Brokerage,broker,HK,HKD,NEVWHKZZXXX,38647653535228,HK,2026-08-20,confidential
+CP-082,Orwexpel Securities,broker,IN,INR,ORWVINZZXXX,43680271594292,IN,2025-08-14,confidential
+CP-083,Rosnev Securities,broker,GB,GBP,ROSQGBZZXXX,26535396717238,GB,2026-05-05,confidential
+CP-084,Quinwexix Capital Markets,broker,US,USD,QUIHUSZZXXX,87581956150597,US,2026-08-27,confidential
+CP-085,Corix Capital Markets,broker,IN,INR,CORJINZZXXX,10364301486032,IN,2026-08-18,confidential
+CP-086,Elorros Capital Markets,broker,IN,INR,ELOTINZZXXX,74082532161175,IN,2026-08-06,confidential
+CP-087,Selmor Asset Management,asset_manager,SG,SGD,SELBSGZZXXX,64337268637012,SG,2026-09-11,confidential
+CP-088,Pelba Asset Management,asset_manager,HK,HKD,PELLHKZZXXX,24125587803671,HK,2026-07-27,confidential
+CP-089,Aryarel Capital Markets,broker,SG,SGD,ARYCSGZZXXX,47301658696353,SG,2026-11-16,confidential
+CP-090,Kalven Trust Services,custodian,IN,INR,KALYINZZXXX,15053205186189,IN,2026-07-18,confidential
+CP-091,Haryarcor Capital Markets,broker,US,USD,HARYUSZZXXX,24147075005020,US,2026-07-16,confidential
+CP-092,Bakal Custody,custodian,IN,INR,BAKPINZZXXX,44364658552800,IN,2025-12-23,confidential
+CP-093,Fencor Trust Services,custodian,US,USD,FENRUSZZXXX,92072155662749,US,2026-10-25,confidential
+CP-094,Orixven Custody,custodian,IN,INR,ORIKINZZXXX,86925774587951,IN,2026-08-28,confidential
+CP-095,Seljorul Capital Markets,broker,IN,INR,SELKINZZXXX,25008691095045,IN,2026-08-31,confidential
+CP-096,Wexjorar Trust Services,custodian,IN,INR,WEXXINZZXXX,16906194036949,IN,2025-09-16,confidential
+CP-097,Zanhartor Investors,asset_manager,SG,SGD,ZANVSGZZXXX,98416784217798,SG,2026-03-27,confidential
+CP-098,Joror Custody,custodian,IN,INR,JORCINZZXXX,51536240574042,IN,2026-11-22,confidential
+CP-099,Elros Capital Markets,broker,IN,INR,ELRFINZZXXX,51540092561325,IN,2026-10-17,confidential
+CP-100,Orcor Securities,broker,GB,GBP,ORCXGBZZXXX,65933272948387,GB,2026-10-29,confidential
+CP-101,Cormorar Investors,asset_manager,HK,HKD,CORMHKZZXXX,46896656754392,HK,2026-08-31,confidential
+CP-102,Davenhar Investors,asset_manager,US,USD,DAVLUSZZXXX,95864622208535,US,2025-09-18,confidential
+CP-103,Wexjorul Capital Markets,broker,IN,INR,WEXBINZZXXX,26344466367905,IN,2026-06-09,confidential
+CP-104,Moror Investors,asset_manager,IN,INR,MORPINZZXXX,31748540139247,IN,2026-08-09,confidential
+CP-105,Tornevix Custody,custodian,SG,SGD,TORQSGZZXXX,23981676273178,SG,2026-10-31,confidential
+CP-106,Bamorix Securities,broker,HK,HKD,BAMCHKZZXXX,39852869277258,HK,2026-08-31,confidential
+CP-107,Elsel Custody,custodian,US,USD,ELSGUSZZXXX,40393707082682,US,2025-09-22,confidential
+CP-108,Torar Capital Markets,broker,DE,EUR,TOREDEZZXXX,45276886609788,DE,2026-11-18,confidential
+CP-109,Elar Capital Markets,broker,DE,EUR,ELAUDEZZXXX,12221888679897,DE,2026-10-26,confidential
+CP-110,Quindayar Securities,broker,IN,INR,QUISINZZXXX,25348467924740,IN,2026-09-24,confidential
+CP-111,Yarven Brokerage,broker,IN,INR,YARAINZZXXX,69993828123505,IN,2026-07-14,confidential
+CP-112,Corkaltor Custody,custodian,GB,GBP,CORVGBZZXXX,92384486748409,GB,2026-02-12,confidential
+CP-113,Orquintor Capital Markets,broker,US,USD,ORQDUSZZXXX,87596181839323,US,2025-07-08,confidential
+CP-114,Harnevkal Capital Markets,broker,GB,GBP,HARLGBZZXXX,53982298048500,GB,2026-12-01,confidential
+CP-115,Venpel Securities,broker,GB,GBP,VENCGBZZXXX,23591131420065,GB,2026-05-20,confidential
+CP-116,Rosba Brokerage,broker,GB,GBP,ROSLGBZZXXX,27204221705561,GB,2026-08-04,confidential
+CP-117,Yarbajor Investors,asset_manager,IN,INR,YARSINZZXXX,31776397896933,IN,2026-07-31,confidential
+CP-118,Lunros Capital Markets,broker,GB,GBP,LUNUGBZZXXX,96352987769483,GB,2026-02-10,confidential
+CP-119,Arfenix Trust Services,custodian,GB,GBP,ARFAGBZZXXX,89702323372336,GB,2026-09-27,confidential
+CP-120,Coryar Brokerage,broker,GB,GBP,CORQGBZZXXX,32150610482582,GB,2025-11-30,confidential
+CP-121,Bael Asset Management,asset_manager,IN,INR,BAEXINZZXXX,48294278801125,IN,2026-12-13,confidential
+CP-122,Nevixgal Brokerage,broker,IN,INR,NEVDINZZXXX,93475603474032,IN,2025-11-24,confidential
+CP-123,Harmor Custody,custodian,IN,INR,HARGINZZXXX,29313468703936,IN,2026-01-29,confidential
+CP-124,Arpel Brokerage,broker,GB,GBP,ARPNGBZZXXX,80404092234022,GB,2026-11-22,confidential
+CP-125,Cormoryar Custody,custodian,US,USD,CORCUSZZXXX,54061477256691,US,2026-08-30,confidential
+CP-126,Jordamor Custody,custodian,US,USD,JORVUSZZXXX,22401124729033,US,2026-11-12,confidential
+CP-127,Selmorquin Securities,broker,IN,INR,SELZINZZXXX,41182920767411,IN,2026-10-07,confidential
+CP-128,Quingal Capital Markets,broker,IN,INR,QUIEINZZXXX,24466464619909,IN,2026-07-13,confidential
+CP-129,Zanul Securities,broker,IN,INR,ZANRINZZXXX,73177162753358,IN,2025-08-15,confidential
+CP-130,Ulkalel Investors,asset_manager,GB,GBP,ULKWGBZZXXX,93233350943591,GB,2025-11-18,confidential
+CP-131,Orbalun Trust Services,custodian,IN,INR,ORBVINZZXXX,81363433176428,IN,2026-05-17,confidential
+CP-132,Orsel Custody,custodian,IN,INR,ORSSINZZXXX,73402572969086,IN,2026-08-26,confidential
+CP-133,Wexcorquin Asset Management,asset_manager,IN,INR,WEXQINZZXXX,83570745670493,IN,2025-11-20,confidential
+CP-134,Mornevzan Capital Markets,broker,US,USD,MORWUSZZXXX,57097096555970,US,2026-12-12,confidential
+CP-135,Jorixyar Brokerage,broker,IN,INR,JOREINZZXXX,21468994459384,IN,2026-07-24,confidential
+CP-136,Jorulwex Brokerage,broker,US,USD,JORYUSZZXXX,21926857902482,US,2026-07-26,confidential
+CP-137,Elvenwex Brokerage,broker,IN,INR,ELVCINZZXXX,81564563602453,IN,2026-08-13,confidential
+CP-138,Galkal Capital Markets,broker,IN,INR,GALEINZZXXX,51627154454356,IN,2026-04-23,confidential
+CP-139,Tormor Securities,broker,DE,EUR,TORVDEZZXXX,16147977993567,DE,2025-07-13,confidential
+CP-140,Ortor Trust Services,custodian,IN,INR,ORTHINZZXXX,43661952259188,IN,2026-09-02,confidential
+CP-141,Gallunven Investors,asset_manager,IN,INR,GALNINZZXXX,84232079744565,IN,2026-10-14,confidential
+CP-142,Torel Capital Markets,broker,IN,INR,TORMINZZXXX,82610055218541,IN,2025-10-29,confidential
+CP-143,Ixor Brokerage,broker,DE,EUR,IXOCDEZZXXX,68390194936723,DE,2025-11-21,confidential
+CP-144,Morcor Trust Services,custodian,IN,INR,MORDINZZXXX,57187302273741,IN,2026-01-20,confidential
+CP-145,Pelwexel Brokerage,broker,DE,EUR,PELADEZZXXX,21153625728711,DE,2026-07-21,confidential
+CP-146,Rosyar Brokerage,broker,IN,INR,ROSKINZZXXX,52383757933951,IN,2026-11-27,confidential
+CP-147,Cordapel Brokerage,broker,IN,INR,CORSINZZXXX,44048675565438,IN,2026-07-17,confidential
+CP-148,Torlun Securities,broker,GB,GBP,TORXGBZZXXX,22050253226446,GB,2026-11-08,confidential
+CP-149,Morpel Securities,broker,US,USD,MORJUSZZXXX,12288132301812,US,2026-09-21,confidential
+CP-150,Zansel Brokerage,broker,IN,INR,ZANBINZZXXX,86842773005608,IN,2026-11-21,confidential
