@@ -39,7 +39,8 @@ backend/                 uv project "sdc"
 frontend/                Ops console: break queue + triage panel
 data/sample/             6 hand-made breaks used by the unit tests
 data/synthetic/          full synthetic pack: 5,000 trades, 150 SSIs, 300 breaks (`make data`)
-docs/01-…07-             deliverables per area (discovery → runbook)
+01-…07-                  deliverables per area (discovery → runbook)
+docs/                    training decks (PDF)
 infra/                   CDK or Terraform
 .github/workflows/ci.yml lint, tests, eval gate, frontend build
 ```

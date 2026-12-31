@@ -10,6 +10,7 @@
 |--------|------|---------|
 | `sample/` | 6 hand-made breaks, 6 trades, 3 SSIs | Unit tests and the 6-case golden set |
 | `synthetic/` | Full pack: 5,000 trades, 150 SSIs, 300 break tickets | Building and demoing the copilot |
+| `discovery/` | Day 2 interview data: raw notes per stakeholder (`interviews/`) and 90 tagged note items (`interview_notes.jsonl`) | Lab 4 synthesis, success criteria (1.4) |
 | `pack/` | The official data pack from Hatchtra, if you get it (git-ignored) | — |
 
 ## Regenerating `synthetic/`
@@ -28,7 +29,7 @@ in `backend/.env`.
 
 ## Distributions and where they come from
 
-S = said by the client in discovery, A = assumed by the team (see `docs/01-discovery`, `docs/02-value`).
+S = said by the client in discovery, A = assumed by the team (see `01-discovery`, `02-value`).
 
 | Measure | Target | Source | Realised (seed 42) |
 |---------|--------|--------|--------------------|

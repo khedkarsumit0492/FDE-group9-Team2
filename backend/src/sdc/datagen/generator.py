@@ -7,9 +7,9 @@ Writes, from a fixed seed so every team member gets identical files:
                      CONFIDENTIAL in the scenario; account numbers are synthetic
 * ``breaks.json``  - historical break tickets with resolution notes     (default 300)
 * ``breaks.csv``   - the same tickets, flat, for the pandas baseline check (Day 2 deck)
-* ``summary.json`` - realised distributions, to compare with docs/02-value
+* ``summary.json`` - realised distributions, to compare with 02-value
 
-Distributions come from the project brief, docs/01-discovery and docs/02-value.
+Distributions come from the project brief, 01-discovery and 02-value.
 Every value is invented: no real client, counterparty, security or account.
 
 Usage (from backend/)::

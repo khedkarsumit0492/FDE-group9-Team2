@@ -7,6 +7,11 @@ Stakeholder map, interview notes, system inventory, pain-point log (increments 1
 
 ## Discovery interview notes (Day 2, Lab 3)
 
+**Synthetic data files:** the note-taker's raw notes are in
+[`data/discovery/interviews/`](../data/discovery/interviews/) (one file per stakeholder), and every
+note item, tagged by bucket and S/M/A, is in
+[`data/discovery/interview_notes.jsonl`](../data/discovery/interview_notes.jsonl).
+
 **How these notes work** (Day 2 deck, "Taking notes live"):
 
 - Every line goes in one of five buckets: **FACTS**, **ASSUMED**, **UNKNOWN** (with who can answer it),
